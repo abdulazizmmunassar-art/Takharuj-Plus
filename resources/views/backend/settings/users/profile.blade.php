@@ -1,0 +1,74 @@
+@extends('backend.layouts.app')
+
+@section('content')
+    <!-- Content Header (Page header) -->
+    <div class="content-header">
+        <div class="container-fluid">
+            <div class="row mb-2">
+                <div class="col-sm-6">
+                    <h1 class="m-0 text-dark">{!! trans('lang.user_profile') !!} <small> </small></h1>
+                </div><!-- /.col -->
+                <div class="col-sm-6">
+                    <ol class="breadcrumb float-sm-right">
+                        <li class="breadcrumb-item"><a href="{{url('/dashboard')}}"><i class="fa fa-dashboard"></i> {{trans('lang.dashboard')}}</a></li>
+                        <li class="breadcrumb-item active">{{trans('lang.user_profile')}}</li>
+                    </ol>
+                </div><!-- /.col -->
+            </div><!-- /.row -->
+        </div><!-- /.container-fluid -->
+    </div>
+    <!-- /.content-header -->
+    <section class="content">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-md-3">
+
+                    <!-- Profile Image -->
+                    <div class="card">
+                        <div class="card-header">
+                            <h3 class="card-title"><i class="fa fa-user mr-2"></i> {{trans('lang.user_about_me')}}</h3>
+                        </div>
+                        <div class="card-body box-profile">
+                            <div class="text-center">
+                                <img src="{{auth()->user()->photo }}" class="profile-user-img img-fluid img-circle" alt="{{auth()->user()->name}}">
+                            </div>
+                            <h3 class="profile-username text-center">{{auth()->user()->name}}</h3>
+                      {{--       <p class="text-muted text-center">{{implode(', ',$rolesSelected)}}</p> --}}
+                            <a class="btn btn-outline-{{setting('theme_color')}} btn-block" href="mailto:{{auth()->user()->email}}"><i class="fa fa-envelope mr-2"></i>{{auth()->user()->email}}
+                            </a>
+                        </div>
+                        <!-- /.card-body -->
+                    </div>
+                    <!-- /.card -->
+
+                </div>
+                <!-- /.col -->
+                <div class="col-md-9">
+                    @include('flash::message')
+                    @include('adminlte-templates::common.errors')
+                    <div class="clearfix"></div>
+                    <div class="card">
+                        <div class="card-header">
+                            <ul class="nav nav-tabs align-items-end card-header-tabs w-100">
+                                <li class="nav-item">
+                                    <a class="nav-link active" href="{!! url()->current() !!}"><i class="fa fa-cog mr-2"></i>{{trans('lang.app_setting')}}</a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="card-body">
+                            {!! Form::model($user, ['route' => ['users.update', $user->id], 'method' => 'patch']) !!}
+                            <div class="row">
+
+
+                                @include('backend.settings.users.fields')
+                            </div>
+                            {!! Form::close() !!}
+                            <div class="clearfix"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+@endsection
+

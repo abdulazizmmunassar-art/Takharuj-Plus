@@ -1,0 +1,457 @@
+.reports-page {
+    padding: 10px 0 24px;
+}
+
+.reports-hero {
+    background: linear-gradient(135deg, #f8fafc 0%, #eef2ff 100%);
+    border: 1px solid #e5e7eb;
+    border-radius: 18px;
+    padding: 22px;
+    margin-bottom: 20px;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05);
+}
+
+.reports-hero-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.reports-title {
+    margin: 0;
+    font-size: 28px;
+    font-weight: 800;
+    color: #000000;
+}
+
+.reports-subtitle {
+    margin-top: 6px;
+    font-size: 14px;
+    color: #6b7280;
+}
+
+.reports-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.reports-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    min-width: 110px;
+    padding: 10px 16px;
+    border-radius: 12px;
+    border: 1px solid #d1d5db;
+    background: #ffffff;
+    color: #374151;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: 0.2s ease;
+    cursor: pointer;
+}
+
+.reports-btn:hover {
+    text-decoration: none;
+    color: #111827;
+    background: #f9fafb;
+    transform: translateY(-1px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+}
+
+.reports-shortcuts {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 14px;
+    margin-bottom: 20px;
+}
+
+.shortcut-card {
+    display: block;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    padding: 18px 16px;
+    text-align: center;
+    text-decoration: none;
+    color: #111827;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.04);
+    transition: 0.2s ease;
+}
+
+.shortcut-card:hover {
+    text-decoration: none;
+    color: #111827;
+    transform: translateY(-2px);
+    box-shadow: 0 12px 26px rgba(15, 23, 42, 0.07);
+    border-color: #c7d2fe;
+}
+
+.shortcut-icon {
+    width: 46px;
+    height: 46px;
+    margin: 0 auto 10px;
+    border-radius: 14px;
+    background: #eef2ff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #4f46e5;
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.shortcut-title {
+    font-size: 14px;
+    font-weight: 800;
+    margin-bottom: 4px;
+}
+
+.shortcut-subtitle {
+    font-size: 12px;
+    color: #6b7280;
+    line-height: 1.6;
+}
+
+.reports-stats {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 14px;
+    margin-bottom: 20px;
+}
+
+.stat-card,
+.report-table-card {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    padding: 18px;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.04);
+}
+
+.stat-label {
+    font-size: 13px;
+    color: #6b7280;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.stat-value {
+    font-size: 28px;
+    font-weight: 800;
+    color: #111827;
+    line-height: 1;
+}
+
+.reports-charts {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.chart-card {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 18px;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.04);
+    overflow: hidden;
+}
+
+.chart-card-head {
+    padding: 16px 18px;
+    border-bottom: 1px solid #eef2f7;
+    background: #fafafa;
+}
+
+.chart-card-title {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 800;
+    color: #111827;
+}
+
+.chart-card-subtitle {
+    margin-top: 4px;
+    font-size: 12px;
+    color: #6b7280;
+}
+
+.chart-card-body {
+    padding: 18px;
+}
+
+.proposal-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.proposal-box {
+    border-radius: 14px;
+    padding: 16px;
+    color: #111827;
+    border: 1px solid #e5e7eb;
+    background: #fff;
+}
+
+.proposal-box .label {
+    font-size: 13px;
+    font-weight: 700;
+    color: #6b7280;
+    margin-bottom: 8px;
+}
+
+.proposal-box .value {
+    font-size: 30px;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.proposal-pending { background: #fffbeb; border-color: #fde68a; }
+.proposal-accepted { background: #ecfdf5; border-color: #a7f3d0; }
+.proposal-rejected { background: #fef2f2; border-color: #fecaca; }
+.proposal-edit { background: #eff6ff; border-color: #bfdbfe; }
+
+.college-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.college-item {
+    display: grid;
+    grid-template-columns: 140px 1fr 50px;
+    align-items: center;
+    gap: 12px;
+}
+
+.college-name {
+    font-size: 13px;
+    font-weight: 700;
+    color: #374151;
+}
+
+.college-bar-wrap {
+    width: 100%;
+    height: 12px;
+    background: #eef2f7;
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.college-bar {
+    height: 100%;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #818cf8, #6366f1);
+    min-width: 8px;
+}
+
+.college-value {
+    text-align: left;
+    font-weight: 800;
+    color: #111827;
+    font-size: 13px;
+}
+
+.report-page-title {
+    font-size: 26px;
+    font-weight: 800;
+    color: #111827;
+    margin-bottom: 6px;
+}
+
+.report-page-subtitle {
+    color: #6b7280;
+    margin-bottom: 18px;
+}
+
+.report-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.report-table th,
+.report-table td {
+    padding: 12px 10px;
+    border-bottom: 1px solid #eef2f7;
+    text-align: right;
+    font-size: 13px;
+    vertical-align: middle;
+}
+
+.report-table th {
+    background: #fafafa;
+    color: #6b7280;
+    font-weight: 800;
+}
+
+.report-badge {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.report-badge-active {
+    background: #ecfdf5;
+    color: #065f46;
+}
+
+.report-badge-inactive {
+    background: #fef2f2;
+    color: #991b1b;
+}
+
+.report-badge-pending {
+    background: #fffbeb;
+    color: #92400e;
+}
+
+.report-badge-edit {
+    background: #eff6ff;
+    color: #1d4ed8;
+}
+
+@media (max-width: 1400px) {
+    .reports-shortcuts {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .reports-stats {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 992px) {
+    .reports-shortcuts {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .reports-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .reports-charts {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 576px) {
+    .reports-title,
+    .report-page-title {
+        font-size: 22px;
+    }
+
+    .reports-shortcuts,
+    .reports-stats,
+    .proposal-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .reports-btn {
+        width: 100%;
+    }
+
+    .reports-actions {
+        width: 100%;
+    }
+
+    .college-item {
+        grid-template-columns: 1fr;
+    }
+
+    .college-value {
+        text-align: right;
+    }
+
+    .report-table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+}
+.report-filter-card {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    padding: 18px;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.04);
+    margin-bottom: 18px;
+}
+
+.report-filter-form {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr auto auto;
+    gap: 12px;
+    align-items: end;
+}
+
+.report-filter-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: 700;
+    color: #6b7280;
+    margin-bottom: 8px;
+}
+
+.report-filter-control {
+    width: 100%;
+    height: 44px;
+    border: 1px solid #d1d5db;
+    border-radius: 12px;
+    padding: 0 14px;
+    background: #fff;
+    color: #111827;
+    font-size: 14px;
+    outline: none;
+    transition: .2s ease;
+}
+
+.report-filter-control:focus {
+    border-color: #818cf8;
+    box-shadow: 0 0 0 3px rgba(129, 140, 248, 0.12);
+}
+
+.report-filter-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.report-btn-primary {
+    background: #6366f1;
+    color: #ffffff;
+    border-color: #6366f1;
+}
+
+.report-btn-primary:hover {
+    background: #4f46e5;
+    color: #ffffff;
+    border-color: #4f46e5;
+}
+
+@media (max-width: 992px) {
+    .report-filter-form {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 576px) {
+    .report-filter-form {
+        grid-template-columns: 1fr;
+    }
+
+    .report-filter-actions {
+        width: 100%;
+    }
+
+    .report-filter-actions .reports-btn {
+        width: 100%;
+    }
+}

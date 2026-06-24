@@ -1,0 +1,12 @@
+'$FIELD_NAME$' => new Column(
+      [
+      'title' => __('lang.$MODEL_NAME_SNAKE$_$FIELD_NAME$'),
+      'data' => '$FIELD_NAME$',
+      'orderable'  => true,
+      'visible' => true,
+       $SEARCHABLE$
+
+
+      ])
+
+

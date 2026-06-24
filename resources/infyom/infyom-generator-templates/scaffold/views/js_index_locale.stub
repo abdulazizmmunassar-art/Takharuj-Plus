@@ -1,0 +1,76 @@
+@extends('$VIEW_PREFIX$layouts.app')
+ @section('title',trans('lang.$MODEL_NAME_SNAKE$_plural'))
+@section('content')
+@section('vendor-styles')
+    @include('backend.layouts.datatables_css')
+@endsection
+  <div class="content-header row">
+                <div class="content-header-left col-12 mb-2 mt-1">
+                   <h3 class=" pr-1 mb-0"> @lang('lang.$MODEL_NAME_SNAKE$_plural')</h3>
+                    <div class="row breadcrumbs-top">
+                        <div class="col-lg-8 col-md-8 col-xs-12">
+
+
+                            <div class="breadcrumb-wrapper col-12">
+                                <ol class="breadcrumb p-0 mb-0">
+                                    <li class="breadcrumb-item"><a href="{{url('/admin')}}"><i class="bx bx-home-alt"></i>&nbsp;@lang('lang.dashboard')</a>
+                                    </li>
+                                    <li class="breadcrumb-item"> @lang('lang.$MODEL_NAME_SNAKE$_plural')
+                                    </li>
+                                     <li class="breadcrumb-item active"> @lang('lang.home')
+                                    </li>
+                                </ol>
+                            </div>
+                        </div>
+                           <div class="col-lg-4 col-md-4  col-xs-12">
+
+
+             @can('$ROUTE_NAMED_PREFIX$$MODEL_NAME_PLURAL_CAMEL$.create')
+  <a class=" btn btn-outline-primary glow shadow round mr-1 mb-1 pull-right" style="margin-top: -10px;margin-bottom: 5px" href="{{ route('$ROUTE_NAMED_PREFIX$$MODEL_NAME_PLURAL_CAMEL$.create') }}">@lang('crud.add_new')</a>
+  @endcan
+
+                           </div>
+                    </div>
+                </div>
+            </div>
+
+
+
+    <div class="content">
+        <div class="clearfix"></div>
+
+        @include('flash::message')
+
+        <div class="clearfix"></div>
+        <div class="card">
+            <div class="card-body">
+                    @include('$VIEW_PREFIX$$MODEL_NAME_PLURAL_SNAKE$.table')
+                    @include('$VIEW_PREFIX$$MODEL_NAME_PLURAL_SNAKE$.templates.templates')
+            </div>
+        </div>
+        <div class="text-center">
+        $PAGINATE$
+        </div>
+    </div>
+@endsection
+@section('vendor-scripts')
+     <script>
+        let recordsURL = "{{ route('$ROUTE_NAMED_PREFIX$$MODEL_NAME_PLURAL_CAMEL$.index') }}/";
+    </script>
+      <script src="{{ static_asset('assets/js/app.js') }}"></script>
+      <script type="text/javascript" src="{{static_asset('vendors/datatables/jquery.dataTables.js')}}"></script>
+<script type="text/javascript" src="{{static_asset('vendors/datatables/dataTables.bootstrap4.js')}}"></script>
+<script type="text/javascript" src="{{static_asset('vendors/datatables/buttons/dataTables.buttons.min.js')}}"></script>
+<script type="text/javascript" src="{{static_asset('vendors/datatables/buttons.js') }}"></script>
+<script type="text/javascript" src="{{static_asset('vendors/datatables/buttons/buttons.colVis.min.js')}}"></script>
+{{-- <script type="text/javascript" src="{{ static_asset('vendors/datatables/buttons.server-side.js') }}"></script> --}}
+<script type="text/javascript" src="{{ static_asset('vendor/datatables/buttons.server-side.js') }}"></script>
+<script type="text/javascript" src="{{ static_asset('vendors/datatables/colreorder/js/dataTables.colReorder.js') }}"></script>
+<script type="text/javascript" src="{{ static_asset('vendors/datatables/responsive/js/datatables.responsive.js') }}"></script>
+<script type="text/javascript" src="{{ static_asset('vendors/datatables/rowgroup/js/dataTables.rowGroup.js') }}"></script>
+
+
+
+    <script src="{{ static_asset('assets/js/custom/custom-datatable.js') }}"></script>
+    <script src="{{static_asset('assets/js/$TABLE_NAME$/$TABLE_NAME$.js')}}"></script>
+@endsection

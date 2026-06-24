@@ -1,0 +1,87 @@
+/*================================================================================
+	Item Name: Frest HTML Admin Template
+	Version: 1.0
+	Author: PIXINVENT
+	Author URL: http://www.themeforest.net/user/pixinvent
+================================================================================
+
+NOTE:
+------
+PLACE HERE YOUR OWN SCSS CODES AND IF NEEDED, OVERRIDE THE STYLES FROM THE OTHER STYLESHEETS.
+WE WILL RELEASE FUTURE UPDATES SO IN ORDER TO NOT OVERWRITE YOUR STYLES IT'S BETTER LIKE THIS.  */
+
+
+/*#4860ab*/
+
+body.vertical-layout.vertical-menu-modern.menu-expanded .main-menu {
+
+  width: 16% !important;
+  border-radius: 34px 0 0 0;
+}
+
+.main-menu .navbar-header .navbar-brand .brand-logo {
+
+  width: 50px !important;
+
+}
+
+/*.font-size-menu
+{
+  font-size: 14px;
+}*/
+
+
+.positionIcon
+{
+  position: relative;
+    top: -20px;
+   right:-35px;
+}
+
+
+body.vertical-layout.vertical-menu-modern .main-menu .navigation > li > a > i {
+  width: 1.6rem !important;
+  margin-left: 0.4rem !important;
+  float: right;
+}
+
+body.vertical-layout.vertical-menu-modern .main-menu .navigation .menu-content > li > a > i {
+  margin-left: 0.3rem !important;
+}
+
+.main-menu .navigation li > a > i, .main-menu .dropdown-menu i, .main-menu .dropdown-user > a > i, .main-menu .navigation > li > a > i {
+
+  margin-right: -2px !important;
+}
+
+/* .main-menu .navbar-header {
+  width: 15%;
+
+} */
+
+.header-navbar.fixed-top {
+  right: -195px !important;
+}
+
+html body .content {
+
+  margin-right: 200px;
+}
+
+
+/* html body.navbar-sticky .app-content .content-wrapper { */
+  /* padding: 1.8rem 0 0 3rem; */
+  /* margin-top: 3rem; */
+  /* margin-right: 1rem; */
+  /* right: 5px; */
+  /* left: 30px; */
+  /* position: relative; */
+/* } */
+
+
+/* .container-fluid {
+
+  padding-right: 1px !important;
+
+} */
+

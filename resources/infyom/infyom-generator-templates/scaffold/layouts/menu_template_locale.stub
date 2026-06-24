@@ -1,0 +1,10 @@
+@can('$MODEL_NAME_PLURAL_CAMEL$.index')
+<li>
+  <a class="{{ Request::is('$MODEL_NAME_PLURAL_CAMEL$*') ? 'active' : '' }}" href="{!! route('$ROUTE_NAMED_PREFIX$$MODEL_NAME_PLURAL_CAMEL$.index') !!}">
+ <i class="bx bx-right-arrow-alt"></i>
+   <span class="menu-item">{{ trans('lang.$MODEL_NAME_SNAKE$_plural') }}</span>
+
+  </a>
+</li>
+
+@endcan

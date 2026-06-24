@@ -1,0 +1,16 @@
+0000000000000000000000000000000000000000 20577aa603f13efada4b48505fc8b4ccbddcca59 unknown <abdulazizmmunassar-art> 1782266557 +0300	commit (initial): Initial commit
+20577aa603f13efada4b48505fc8b4ccbddcca59 0000000000000000000000000000000000000000 unknown <abdulazizmmunassar-art> 1782266572 +0300	Branch: renamed refs/heads/master to refs/heads/main
+0000000000000000000000000000000000000000 20577aa603f13efada4b48505fc8b4ccbddcca59 unknown <abdulazizmmunassar-art> 1782266572 +0300	Branch: renamed refs/heads/master to refs/heads/main
+20577aa603f13efada4b48505fc8b4ccbddcca59 efabd36675c3366028beabb8ae670325d410a361 unknown <abdulazizmmunassar-art> 1782266828 +0300	commit: Remove unnecessary flag icons
+efabd36675c3366028beabb8ae670325d410a361 963ed355a019ecdec4518bb0e55a65e4a72c4bf8 unknown <abdulazizmmunassar-art> 1782267069 +0300	commit: Update gitignore to exclude flags
+963ed355a019ecdec4518bb0e55a65e4a72c4bf8 0000000000000000000000000000000000000000 unknown <abdulazizmmunassar-art> 1782267340 +0300	Branch: renamed refs/heads/main to refs/heads/main
+963ed355a019ecdec4518bb0e55a65e4a72c4bf8 963ed355a019ecdec4518bb0e55a65e4a72c4bf8 unknown <abdulazizmmunassar-art> 1782267340 +0300	Branch: renamed refs/heads/main to refs/heads/main
+963ed355a019ecdec4518bb0e55a65e4a72c4bf8 0000000000000000000000000000000000000000 unknown <abdulazizmmunassar-art> 1782267356 +0300	Branch: renamed refs/heads/main to refs/heads/main
+963ed355a019ecdec4518bb0e55a65e4a72c4bf8 963ed355a019ecdec4518bb0e55a65e4a72c4bf8 unknown <abdulazizmmunassar-art> 1782267356 +0300	Branch: renamed refs/heads/main to refs/heads/main
+963ed355a019ecdec4518bb0e55a65e4a72c4bf8 0000000000000000000000000000000000000000 unknown <abdulazizmmunassar-art> 1782267382 +0300	Branch: renamed refs/heads/main to refs/heads/main
+963ed355a019ecdec4518bb0e55a65e4a72c4bf8 963ed355a019ecdec4518bb0e55a65e4a72c4bf8 unknown <abdulazizmmunassar-art> 1782267382 +0300	Branch: renamed refs/heads/main to refs/heads/main
+963ed355a019ecdec4518bb0e55a65e4a72c4bf8 77aa10d27d37c9916889dcac15a75e73fe23169a unknown <abdulazizmmunassar-art> 1782268011 +0300	commit: إزالة مكتبات الـ vendor غير الضرورية من المستودع
+77aa10d27d37c9916889dcac15a75e73fe23169a 27771d170b5a9dba46c60abf49cd3f13a11805d5 unknown <abdulazizmmunassar-art> 1782268132 +0300	commit: تحديث ملف الـ gitignore
+27771d170b5a9dba46c60abf49cd3f13a11805d5 5be9b96a8ec637d880362fe50408bde1e96d0b7a unknown <abdulazizmmunassar-art> 1782268375 +0300	commit: إعادة بناء سجل الـ Git وتنظيف الملفات غير الضرورية
+5be9b96a8ec637d880362fe50408bde1e96d0b7a 8ef34e323ca17baa13a1fbfb1b93759db9252324 unknown <abdulazizmmunassar-art> 1782268546 +0300	commit: تعديل: استبعاد مجلدات المكتبات من المستودع
+8ef34e323ca17baa13a1fbfb1b93759db9252324 b6837f66ba08bfd5da523e26440265bc819c7d60 unknown <abdulazizmmunassar-art> 1782269547 +0300	commit: إزالة مفاتيح API الحساسة لأسباب أمنية

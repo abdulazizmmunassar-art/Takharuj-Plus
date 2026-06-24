@@ -1,0 +1,7 @@
+[
+    'data' => '$FIELD_NAME$',
+    'title' => trans('lang.$MODEL_NAME_SNAKE$_$FIELD_NAME$'),
+    'orderable'  => true,
+    'visible' => true,
+     $SEARCHABLE$
+]

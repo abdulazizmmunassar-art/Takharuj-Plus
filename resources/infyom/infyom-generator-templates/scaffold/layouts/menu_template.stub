@@ -1,0 +1,9 @@
+<li class="">
+    <a href="{{ route('$ROUTE_NAMED_PREFIX$$MODEL_NAME_PLURAL_CAMEL$.index') }}"
+       class="{{ Request::is('$ROUTE_PREFIX$$MODEL_NAME_PLURAL_CAMEL$*') ? 'active' : '' }}">
+       <i class="bx bx-right-arrow-alt"></i>
+        <span class="menu-item">$MODEL_NAME_PLURAL_HUMAN$</span>
+
+    </a>
+</li>
+

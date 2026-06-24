@@ -1,0 +1,9 @@
+<!-- $FIELD_NAME_TITLE$ Field -->
+  <div class="row">
+        <div class="col-sm-4">
+             {!! Form::label('$FIELD_NAME$', trans("lang.$MODEL_NAME_SNAKE$_$FIELD_NAME$").':') !!}
+        </div>
+        <div class="form-group col-sm-8">
+            <p>{{ $$MODEL_NAME_CAMEL$->$FIELD_NAME$ }}</p>
+        </div>
+  </div>
